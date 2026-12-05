@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="icon" type="image/jpeg" href="../assets/favicon.jpg">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - BluGrid</title>
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="../animations.css">
+<script src="../animations.js"></script>
+
+    <!-- fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Pinyon+Script&display=swap" rel="stylesheet">
+</head>
+
+<body class="page-contact">
+
+    <main class="contact-main">
+
+        <!-- Close (back to home) -->
+        <a href="../index.html" class="close-btn" aria-label="Close and return home">
+            <svg viewBox="0 0 24 24" width="40" height="40" aria-hidden="true">
+                <path d="M3 3l18 18M21 3L3 21"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.5"
+                      stroke-linecap="square"/>
+            </svg>
+        </a>
+
+        <h1 class="contact-title">Contact</h1>
+        <p class="contact-tagline">We would love to hear from you.</p>
+
+        <form class="contact-form" id="contact-form"
+              action="https://formsubmit.co/info@blugrid.net" method="POST">
+
+            <!-- FormSubmit settings -->
+            <input type="hidden" name="_subject" value="New message from the BluGrid website">
+            <input type="hidden" name="_template" value="table">
+            <input type="hidden" name="_captcha" value="false">
+            <!-- Spam trap: real visitors never see or fill this in -->
+            <input type="text" name="_honey" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+            <div class="field">
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" name="name" autocomplete="name" required>
+            </div>
+
+            <div class="field">
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" autocomplete="email" required>
+            </div>
+
+            <div class="field">
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" rows="1" required></textarea>
+            </div>
+
+            <button type="submit" class="submit-btn">Submit</button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+
+    </main>
+
+    <!-- Footer panel -->
+    <footer class="contact-footer">
+        <a href="https://www.linkedin.com/" class="footer-linkedin" aria-label="BluGrid on LinkedIn" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" width="40" height="40" aria-hidden="true">
+                <path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+            </svg>
+        </a>
+
+        <div class="footer-logo" role="img" aria-label="BluGrid">
+            <svg viewBox="0 22.5 25 8.5" width="150" aria-hidden="true">
+                <g transform="translate(-559.90631,-101.34945)">
+                    <path fill="currentColor"
+                       d="m 559.90631,130.64182 h 2.28738 q 0.97098,0 1.40466,-0.38379 0.43752,-0.38763 0.43752,-1.15904 v -0.0115 q 0,-0.66011 -0.42984,-0.99785 -0.42601,-0.33773 -1.20126,-0.34925 l 0.0269,0.18038 q 0.64093,-0.0269 0.97483,-0.30319 0.33389,-0.28016 0.33389,-0.82131 v -0.008 q 0,-0.4759 -0.16503,-0.77909 -0.16119,-0.30703 -0.52195,-0.45671 -0.36076,-0.15352 -0.96331,-0.15352 h -2.18375 z m 1.22428,-0.87504 v -1.41618 h 0.95947 q 0.36844,0 0.52195,0.16119 0.15352,0.15735 0.15352,0.54114 v 0.0115 q 0,0.37612 -0.15352,0.54115 -0.14967,0.16119 -0.51043,0.16119 z m 0,-2.21446 v -1.27418 h 0.82515 q 0.3147,0 0.45287,0.15351 0.142,0.14968 0.142,0.4759 v 0.0115 q 0,0.33005 -0.14584,0.48357 -0.142,0.14968 -0.4759,0.14968 z m 3.4848,3.0895 h 1.22429 v -5.51505 h -1.22429 z m 3.35431,0.12281 h 0.008 q 0.5872,0 0.93644,-0.40298 0.34925,-0.40298 0.34925,-1.24348 v -0.29935 h -0.0921 v 0.27249 q 0,0.35692 -0.18038,0.52963 -0.18038,0.16886 -0.51428,0.16886 h -0.008 q -0.3339,0 -0.48741,-0.16119 -0.15352,-0.16119 -0.15352,-0.51427 v -2.56755 h -1.22428 v 2.6942 q 0,0.77141 0.34157,1.14752 0.34541,0.37612 1.02471,0.37612 z m 1.20126,-0.12281 h 1.22429 v -4.09503 h -1.22429 z m 4.03746,0.12281 h 0.008 q 0.72153,0 1.20126,-0.21109 0.48357,-0.21108 0.72152,-0.62557 0.24179,-0.41449 0.24179,-1.02855 v -1.15521 l -2.107,-0.008 v 0.88271 h 0.94412 v 0.23027 q 0,0.29936 -0.0959,0.50277 -0.0959,0.19957 -0.31086,0.29935 -0.21493,0.0998 -0.56801,0.0998 h -0.008 q -0.52963,0 -0.76757,-0.23795 -0.23412,-0.23795 -0.23412,-0.77526 v -1.43153 q 0,-0.54114 0.23412,-0.77909 0.23794,-0.23795 0.76757,-0.23795 h 0.008 q 0.53346,0 0.75222,0.2226 0.2226,0.21876 0.2226,0.62941 v 0.0153 h 1.16288 v -0.0652 q 0,-0.88271 -0.54114,-1.3471 -0.54114,-0.46438 -1.62343,-0.46438 h -0.008 q -1.08229,0 -1.65029,0.49509 -0.56801,0.49508 -0.56801,1.53515 v 1.42386 q 0,1.03623 0.56801,1.53515 0.568,0.49509 1.65029,0.49509 z m 3.94918,-2.19911 h 0.0768 v -0.19957 q 0,-0.4759 0.22643,-0.6985 0.22644,-0.22643 0.6985,-0.22643 h 0.008 q 0.1727,0 0.284,0.0115 0.11514,0.0115 0.19957,0.0345 v -1.03623 q -0.0614,-0.0192 -0.142,-0.0269 -0.0768,-0.0115 -0.18806,-0.0115 h -0.004 q -0.6179,0 -0.89039,0.46054 -0.26865,0.46055 -0.26865,1.31256 z m -1.14753,2.0763 h 1.22045 v -4.09503 h -1.22045 z m 3.08567,0 h 1.22812 v -4.09887 h -1.22812 z m 0.61022,-4.75898 q 0.33006,0 0.52963,-0.17271 0.19957,-0.1727 0.19957,-0.44519 0,-0.27249 -0.19957,-0.44136 -0.19957,-0.1727 -0.52963,-0.1727 -0.32622,0 -0.52963,0.1727 -0.19957,0.16887 -0.19957,0.44136 0,0.27249 0.19957,0.44519 0.20341,0.17271 0.52963,0.17271 z m 2.77095,4.88179 h -0.008 q -0.74838,0 -1.11298,-0.3953 -0.3646,-0.39531 -0.3646,-1.21661 v -1.11683 q 0,-0.82131 0.3646,-1.21661 0.3646,-0.3953 1.11298,-0.3953 h 0.008 q 0.65244,0 0.97866,0.3953 0.33006,0.3953 0.33006,1.2665 v 0.32239 l -0.10746,0.0269 v -0.32238 q 0,-0.37611 -0.17271,-0.57185 -0.16886,-0.19573 -0.5373,-0.19573 h -0.008 q -0.36459,0 -0.52962,0.18422 -0.16503,0.18422 -0.16503,0.55649 v 1.01321 q 0,0.37227 0.16503,0.55649 0.16503,0.18422 0.52962,0.18422 h 0.008 q 0.36844,0 0.5373,-0.1919 0.17271,-0.19573 0.17271,-0.57568 v -0.32238 l 0.10746,0.0269 v 0.32622 q 0,0.8712 -0.33006,1.26651 -0.32622,0.3953 -0.97866,0.3953 z m 2.42554,-0.12281 h -1.22428 v -5.51505 h 1.22428 z"/>
+                </g>
+            </svg>
+        </div>
+
+        <a href="mailto:info@blugrid.net" class="footer-email">info@blugrid.net</a>
+    </footer>
+
+    <script>
+        // Sends the form in the background and shows a message on the page.
+        // If JavaScript is off, the form still posts normally.
+        const form = document.getElementById('contact-form');
+        const status = document.getElementById('form-status');
+        const message = document.getElementById('message');
+
+        // Make the message line grow as the visitor types
+        message.addEventListener('input', () => {
+            message.style.height = 'auto';
+            message.style.height = message.scrollHeight + 'px';
+        });
+
+        form.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const button = form.querySelector('.submit-btn');
+            button.disabled = true;
+            status.textContent = 'Sending...';
+
+            try {
+                const response = await fetch('https://formsubmit.co/ajax/info@blugrid.net', {
+                    method: 'POST',
+                    headers: { 'Accept': 'application/json' },
+                    body: new FormData(form)
+                });
+                if (!response.ok) throw new Error('Request failed');
+                form.reset();
+                message.style.height = 'auto';
+                status.textContent = 'Thank you. Your message has been sent.';
+            } catch (err) {
+                status.textContent = 'Something went wrong. Please email info@blugrid.net directly.';
+            }
+            button.disabled = false;
+        });
+    </script>
+
+</body>
+</html>
