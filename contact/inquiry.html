@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Inquiry - BluGrid</title>
-    <link rel="icon" type="image/jpeg" href="assets/favicon.jpg">
+    <link rel="icon" type="image/jpeg" href="../assets/favicon.jpg">
     <link rel="stylesheet" href="../styles.css">
     <link rel="stylesheet" href="../animations.css">
 <script src="../animations.js"></script>
@@ -34,7 +34,7 @@
         <p class="inquiry-tagline">Get a quote from us within 24 hours.</p>
 
         <form class="inquiry-form" id="inquiry-form"
-              action="https://formsubmit.co/info@blugrid.net" method="POST">
+              action="https://formsubmit.co/hello.blugrid@gmail.com" method="POST">
 
             <!-- FormSubmit settings -->
             <input type="hidden" name="_subject" value="New project inquiry">
@@ -162,12 +162,12 @@
         if (history.length > 1) {
         history.back();
         } else {
-        window.location.href = 'index.html';
+        window.location.href = '../index.html';
         }
         });
 
         const form = document.getElementById('inquiry-form');
-        const status = document.getElementById('form-status');
+        const formStatus = document.getElementById('form-status');
         const service = document.getElementById('service');
         const siteField = document.getElementById('current-site-field');
         const siteInput = document.getElementById('current-site');
@@ -202,21 +202,25 @@
             e.preventDefault();
             const button = form.querySelector('.submit-btn');
             button.disabled = true;
-            status.textContent = 'Sending...';
+            formStatus.textContent = 'Sending...';
 
             try {
-                const response = await fetch('https://formsubmit.co/ajax/info@blugrid.net', {
+                const response = await fetch('https://formsubmit.co/ajax/hello.blugrid@gmail.com', {
                     method: 'POST',
                     headers: { 'Accept': 'application/json' },
                     body: new FormData(form)
                 });
-                if (!response.ok) throw new Error('Request failed');
+                const result = await response.json();
+                if (!response.ok || String(result.success) !== 'true') {
+                    throw new Error(result.message || 'Request failed');
+                }
                 form.reset();
                 document.querySelectorAll('.page-inquiry textarea').forEach(a => a.style.height = 'auto');
                 updateSiteField();
-                status.textContent = 'Thank you. We will send your quote within 24 hours.';
+                formStatus.textContent = 'Thank you. We will send your quote within 24 hours.';
             } catch (err) {
-                status.textContent = 'Something went wrong. Please email info@blugrid.net directly.';
+                console.error(err);
+                formStatus.textContent = 'Something went wrong: ' + err.message;
             }
             button.disabled = false;
         });
